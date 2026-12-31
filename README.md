@@ -15,3 +15,8 @@ C言語、raylib、ManyMouse、Aseprite、FLStudio、Zenology
 
 # 注意
 ウィンドウがドット絵に合わせて小さくなる症状が出る可能性がある、ManyMouseが反応しないor画面裏でも動く可能性がある
+
+
+# 進捗
+12/27頃　作成
+1/1　素材画像8つの作成
