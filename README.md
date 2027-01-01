@@ -19,4 +19,4 @@ C言語、raylib、ManyMouse、Aseprite、FLStudio、Zenology
 
 # 進捗
 12/27頃　リポジトリ作成 <br>
-1/1　素材画像8つの作成
+12/31~1/1　素材画像8つの作成
