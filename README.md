@@ -7,7 +7,7 @@
 ファストスリングパック(スリングホッケー)
 
 # 使用技術
-C言語、raylib、ManyMouse、Aseprite、FLStudio、Zenology
+C言語、raylib、ManyMouse、Aseprite、FLStudio、Zenology、SDL2
 
 # 仕様
 ドット絵、360横、640縦をステージとし、その中に立体感を出す。時間があればステージを1920×1080にする。
@@ -21,3 +21,4 @@ C言語、raylib、ManyMouse、Aseprite、FLStudio、Zenology
 12/27頃　リポジトリ作成 <br>
 12/31~1/1　素材画像8つの作成
 1/1　ファイルの移動、006のかぶり発見、raylibの導入、main.cの作成
+2/2　raylibからSDL2への変更
